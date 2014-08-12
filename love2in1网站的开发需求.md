@@ -46,23 +46,25 @@ http://drupalcode.org/project/jquery_update.git/snapshot/baff5d15a438cfa8216997e
 博文通过tag进行分类，其中一个分类是真爱博文，属于见证类
 
 # 3、祷告墙
+
 发布代祷事项
+
 发布祷告
-祷告小组
+
 
 # 4、婚恋百问
 * 发布问题
 * 回答问题
 * 关闭问题
 
-# 5、婚恋指南
+# 5、主爱书馆
 分为婚前和婚后
 文章
 在线图书
 音频
 视频
 
-# 6、婚恋课堂
+# 6、主爱课堂
 
 
 # 7、活动模块
@@ -71,7 +73,9 @@ http://drupalcode.org/project/jquery_update.git/snapshot/baff5d15a438cfa8216997e
 活动
 
 # 8、通知模块
+
 用户发布博文后，如果有评论，可以发送提醒
+
 用户发布代祷事项后，如果有回应，可以发送提醒
 
 
