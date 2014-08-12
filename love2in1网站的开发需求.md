@@ -1,5 +1,4 @@
-jquery_update: to 1.7
-http://drupalcode.org/project/jquery_update.git/snapshot/baff5d15a438cfa8216997e067518f3c1a28bd5e.tar.gz
+
 
 
  功能规划：
@@ -35,29 +34,57 @@ http://drupalcode.org/project/jquery_update.git/snapshot/baff5d15a438cfa8216997e
 * 职业
 * 受洗时间
 * 其他
+* 我的书单
+* 我的博客
+* 我的祷告
+* 我的活动
+* 我的好友
+
 
 用户之间可以相互关注
 通过站内信进行交流
 
 # 2、博客
+
 用户可以发布博文
+
 用户可以更新自己目前的状态（类似微博）
 
 博文通过tag进行分类，其中一个分类是真爱博文，属于见证类
 
+
 # 3、祷告墙
 
-发布代祷事项
+用户A发布代祷事项
 
-发布祷告
+用户B回应用户A的代祷事项 发布祷告内容。
+
+祷告发布之后，发送站内通知给用户A,发送微信提醒给用户A
+
+用户A收到站内消息，
+
 
 
 # 4、婚恋百问
+
+基于永不止息的问答模块实现
+提供和婚恋有关的文章和常见问答，可输入关键词查找。
+
+这个功能的实现主要需有内容，定义好关键词。
+
+婚恋百问的内容基于drupal的内容模块，将内容发布到一个栏目下面，针对这个栏目的内容进行搜索。
+
+
 * 发布问题
+
+
 * 回答问题
+
+
 * 关闭问题
 
 # 5、主爱书馆
+
 分为婚前和婚后
 文章
 在线图书
@@ -87,9 +114,6 @@ http://drupalcode.org/project/jquery_update.git/snapshot/baff5d15a438cfa8216997e
 * 婚姻辅导 http://cclw.net/soul/marriage.htm
 * 马来西亚博爱辅导中心 http://www.agape.org.my/Chi_About_us.htm
 * 教会杂志 https://www.churchchina.org/?q=no1
-
-
-
 
 
 
