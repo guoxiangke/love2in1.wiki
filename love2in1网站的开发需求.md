@@ -1,4 +1,3 @@
-
  功能规划：
 -----------------
 -----------------
@@ -118,12 +117,19 @@
 
 # 9、搜索模块
 
+其他想法：
+
+* 基于圣经的婚恋观测试
+
 # 参考材料
 
 * 恋爱辅导 http://cclw.net/soul/love.htm
 * 婚姻辅导 http://cclw.net/soul/marriage.htm
 * 马来西亚博爱辅导中心 http://www.agape.org.my/Chi_About_us.htm
 * 教会杂志 https://www.churchchina.org/?q=no1
+* 活水江河博客 http://blog.sina.com.cn/s/articlelist_1270408490_4_1.html
+* 蒙爱网博客 http://blog.sina.com.cn/u/2868263620
+
 
 
 
