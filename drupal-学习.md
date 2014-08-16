@@ -62,7 +62,7 @@ Drupal使用了“反向控制（inversion control即IoC）”的设计模式，
 
 区块在页面中可以放置的地方称为“区域”。区域是由“主题”规定的，Durpal的主题引擎默认将页面分为五个区域，如图3-5所示。每个主题可以自定义页面模板，增加或减少区域。页面模板文件page.tpl.php中包含有区域变量（如$left、$right等），通过修改HTML代码或CSS样式可以实现对定位的修改。一个区域中可以拥有0个或多个区块，但每个区块只能被放置在一个区域中，不能同时出现在两个以上的区域。
 
-！[block](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-5.jpg)
+![block](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-5.jpg)
 
 图3-5 Drupal的默认区域
 
@@ -101,11 +101,11 @@ Drupal中还有一个“菜单系统（Menu System）”，它和本节所说的
 词汇表（Vacabulory）和项（Term）是Drupal分类的核心概念。网站中会有很多内容类型，比如新闻和博客文章。那么，对于新闻和博客文章的分类就可能是不同的。比如新闻分为国内新闻和国际新闻，而博客文章可能分为文学、艺术或个人心得等。这时需要分别为新闻和博客文章各创建一个分类组，每个组里包含只针对某种内容类型的分类。这个分类组就称为词汇表。每个词汇表中包含多个分类项。如图3-6和图3-7所示为新闻的词汇表和博客文章的词汇表。
 
 
-！[xinwen](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-6.jpg)
+![xinwen](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-6.jpg)
 
 图3-6 新闻词汇表
 
-！[fenlei](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-7.jpg)
+![fenlei](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-7.jpg)
 
 
 图3-7 博客文章词汇表
@@ -113,6 +113,6 @@ Drupal中还有一个“菜单系统（Menu System）”，它和本节所说的
 分类模块也是论坛模块的依赖模块。Drupal创建了一个新的词汇表，名称为“Forum”，然后使用词汇项来表示各个论坛。由于分类项间可以有继承关系，因此使用分类就能准确地表达论坛的层次结构。图3-8是一个社区论坛结构。
 
 
-！[luntan](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-8.jpg)
+![luntan](http://drupalchina.cn/sites/default/files/drupal-gaoshou-3-8.jpg)
 图3-8 社区论坛结构
  
