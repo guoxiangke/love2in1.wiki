@@ -1,4 +1,3 @@
-
 https://github.com/PraiseSong
 
 在支付宝工作
@@ -36,3 +35,13 @@ HangZhou,China
 alex.tsai2010@gmail.com
 Joined on Apr 30, 2011
 
+
+https://github.com/guoxiangke
+
+郭向科
+
+读圣经
+ice6@live.cn
+
+微读圣经
+weDevote@gmail.com
