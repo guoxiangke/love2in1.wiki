@@ -1,6 +1,29 @@
 # drupal 学习资料
 
+
+
 * 官方文档 https://www.drupal.org/documentation
+* drupal 7 建站视频 http://www.tvdrupal.com/v_drupal7.html
+* 猪跑啦 http://www.drupalla.com/blog
+
+* 七节课掌握DRUPAL7应用之二：了解DRUPAL的基本功能 http://www.drupalla.com/node/2124
+* 七节课掌握DRUPAL7应用之三：DRUPAL的seo设置 http://www.drupalla.com/node/2740
+* DRUPAL7应用之四：drupal站点的日常技术维护  http://www.drupalla.com/node/3137
+
+跟烦人的垃圾信息说再见。 http://www.drupalla.com/node/2923 
+
+关于 Drupal中 Entity 的通俗解释 http://www.drupalla.com/node/2890
+
+Drupal 7下，如何能让某一个node只开放给特定用户权限（浏览 / 编辑 / 删除）？ http://www.drupalla.com/node/949
+
+
+
+Drupal 下非常炫耀的超级菜单（多列菜单导航）集合。 http://www.drupalla.com/node/2585
+
+如何在node概要（teaser）页面显示多值字段的第一个值 http://www.drupalla.com/node/2391
+
+
+
 
 
 
