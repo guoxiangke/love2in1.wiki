@@ -45,3 +45,15 @@ ice6@live.cn
 
 微读圣经
 weDevote@gmail.com
+
+金马
+
+男，出生于内蒙古，现居上海。
+
+Email: lijinma # 126.com
+
+我现在的工作是web开发，包括Nodejs和PHP。
+
+也特别喜欢web前端的东西，所以一直关注者前端的技术。
+
+平时喜欢写代码，支持开源，希望能为开源的推进出一份力, 争取实现FLOSS的美好远景：
